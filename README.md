@@ -6,7 +6,6 @@ Sou Desenvolvedora Full Stack, com experiência profissional no desenvolvimento 
 
 Tenho experiência com desenvolvimento **front-end e back-end**, integração de APIs, bancos de dados, microsserviços e serviços em nuvem. Atualmente, estou aprofundando meus conhecimentos por meio de projetos práticos, com foco em arquitetura de software, comunicação assíncrona e desenvolvimento de aplicações completas.
 
-Estou em busca de uma nova oportunidade profissional como **Desenvolvedora Full Stack**, especialmente em projetos que utilizem Java, Spring Boot, React e TypeScript.
 
 ---
 
